@@ -1,0 +1,44 @@
+.slot {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  padding: 16px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 10px;
+  align-content: space-between;
+  transition: transform 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+  cursor: pointer;
+  text-align: left;
+  min-height: 110px;
+}
+.slot:hover {
+  transform: translateY(-2px);
+  border-color: #334155;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+}
+.name {
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+}
+.badge {
+  justify-self: start;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.02);
+}
+.badge[data-status="free"] {
+  border-color: rgba(22, 163, 74, 0.45);
+}
+.badge[data-status="occupied"] {
+  border-color: rgba(220, 38, 38, 0.45);
+}
+
+/* State variants */
+.free { box-shadow: inset 0 0 0 1px rgba(22, 163, 74, 0.25); }
+.occupied { box-shadow: inset 0 0 0 1px rgba(220, 38, 38, 0.25); }

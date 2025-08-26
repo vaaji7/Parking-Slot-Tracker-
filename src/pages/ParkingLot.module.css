@@ -1,0 +1,19 @@
+.wrapper {
+  display: grid;
+  gap: 16px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+.cell {
+  display: contents; /* Each cell only wraps the button for semantics */
+}
+
+/* Make grid denser on very narrow screens */
+@media (max-width: 420px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+}
